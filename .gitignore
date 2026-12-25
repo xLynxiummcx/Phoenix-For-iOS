@@ -1,0 +1,13 @@
+.venv/
+.sdks/
+.cache/
+__pycache__/
+dist/
+*.o
+*.dylib
+*.ipa
+*.mcpack
+*.p12
+*.mobileprovision
+*.p8
+*.framework/
